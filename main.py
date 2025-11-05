@@ -1,4 +1,4 @@
-# main.py (project root)
+# PROJECT ROOT
 import sys
 from pathlib import Path
 from PySide6.QtWidgets import QApplication
